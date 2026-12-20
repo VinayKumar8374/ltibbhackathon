@@ -23,8 +23,8 @@ if(isset($_POST['but_logout'])){
 </html>
 
 <?php
-$servername = "mysqldb";
-$username = "root";
+$servername = "new-db.csd4wuuay10w.us-east-1.rds.amazonaws.com";
+$username = "admin";
 $password = "admin123";
 $dbname = "customers";
 
